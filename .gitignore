@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+
+# VS Code configuration
+.vscode/
+
+# Maven build files
+target/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
