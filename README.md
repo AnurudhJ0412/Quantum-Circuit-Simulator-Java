@@ -12,6 +12,8 @@ using a classical computer.
 It supports single-qubit gates, quantum measurements,
 complex-valued amplitudes, and two-qubit entanglement.
 
+Live site: https://quantum-circuit-simulator-java.vercel.app/
+
 ## 🚀 Features
 
 - Single-qubit state representation
