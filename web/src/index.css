@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #05070f;
+  }
+}
+
+/* Custom scrollbar for code blocks and glass panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(5, 7, 15, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 240, 255, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 255, 0.45);
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-[#080c1a]/75 backdrop-blur-md border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.6)];
+  }
+  .glass-panel-hover {
+    @apply transition-all duration-300 hover:border-[#00f0ff]/40 hover:shadow-[0_0_25px_rgba(0,240,255,0.12)];
+  }
+}

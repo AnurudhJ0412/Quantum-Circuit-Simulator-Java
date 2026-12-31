@@ -12,3 +12,9 @@ target/
 
 # Temporary files
 *.tmp
+
+# Web frontend (Node / Vite)
+node_modules/
+dist/
+.env
+.env.local
