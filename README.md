@@ -99,10 +99,16 @@ The simulator can generate the Bell state:
 
 ## ⚠️ Limitations
 
-- Interactive menu currently supports one qubit.
+- The interactive menu currently supports one qubit.
 - Two-qubit simulation runs through separate test programs.
 - The simulator runs on a classical computer.
 - Advanced noise models and hardware simulation are not included.
+
+  ## Future Improvements
+  
+- Integrate two-qubit gates (CNOT) and Bell-state generation into the interactive menu
+- Add multi-qubit visualization and Bloch sphere representation
+- Add unit test assertions with JUnit
 
 ## 👨‍💻 Author
 
