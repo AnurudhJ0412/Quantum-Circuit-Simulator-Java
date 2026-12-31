@@ -25,6 +25,14 @@ const ROUTE_CAMERAS: Record<string, CameraPreset> = {
     pos: [-1.1, 2.5, 5.8],
     lookAt: [0, 0, 0],
   },
+  '/login': {
+    pos: [-2.15, 0.4, 4.1],
+    lookAt: [1.15, -0.05, 0],
+  },
+  '/signup': {
+    pos: [-2.15, 0.4, 4.1],
+    lookAt: [1.15, -0.05, 0],
+  },
 };
 
 export const CameraRig: React.FC<{ pathname: string }> = ({ pathname }) => {
@@ -41,8 +49,10 @@ export const CameraRig: React.FC<{ pathname: string }> = ({ pathname }) => {
     const isMobile = size.width < 768;
 
     // On mobile, keep Bloch sphere centered horizontally so it never clips off-screen
-    const px = isMobile && pathname === '/simulator' ? 0 : preset.pos[0];
-    const lx = isMobile && pathname === '/simulator' ? 0 : preset.lookAt[0];
+    const centerOnMobile =
+      isMobile && (pathname === '/simulator' || pathname === '/login' || pathname === '/signup');
+    const px = centerOnMobile ? 0 : preset.pos[0];
+    const lx = centerOnMobile ? 0 : preset.lookAt[0];
 
     targetPos.current.set(px, preset.pos[1], isMobile ? preset.pos[2] + 1.1 : preset.pos[2]);
     targetLook.current.set(lx, preset.lookAt[1], preset.lookAt[2]);
